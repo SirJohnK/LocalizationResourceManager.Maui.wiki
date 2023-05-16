@@ -59,7 +59,7 @@ public partial class App : ServiceProviderApplication
 ```
 Now you can access the `ServiceProvider` anywhere in your application and resolve anything registered in DI! :smiley:
 
-In your case, you could resolve the `ILocalizationResourceManager`:
+With this, you can resolve and access the `ILocalizationResourceManager` in a ContentView:
 ```c#
 public partial class MyContentView : ContentView
 {
